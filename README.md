@@ -8,11 +8,11 @@ On production, use the `-p` to also remove them.
 **During development:**
 
 ```sh
-wget -qO- https://github.com/0xAHC/npmprune/raw/main/npmprune.sh | sh
+wget -qO- https://raw.githubusercontent.com/0xAHC/npmprune/main/npmrune.sh | sh
 ```
 
 **On deployment:**
 
 ```sh
-wget -qO- https://github.com/0xAHC/npmprune/raw/main/npmprune.sh | sh -- -p
+wget -qO- https://raw.githubusercontent.com/0xAHC/npmprune/main/npmrune.sh | sh -- -p
 ```
