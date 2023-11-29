@@ -16,3 +16,9 @@ wget -qO- https://raw.githubusercontent.com/0xAHC/npmprune/main/npmrune.sh | sh
 ```sh
 wget -qO- https://raw.githubusercontent.com/0xAHC/npmprune/main/npmrune.sh | sh -- -p
 ```
+
+**In a Dockerfile:**
+
+```dockerfile
+RUN wget -qO- https://raw.githubusercontent.com/0xAHC/npmprune/main/npmrune.sh | sh -s -- -p
+```
